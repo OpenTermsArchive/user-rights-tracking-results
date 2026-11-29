@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-11-21T01:15:54.345Z",
+    "date": "2026-11-29T13:15:38.158Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -17,7 +17,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "84133115c197f3848505d7c4fb53afe3ca8a23e7"
+        "snapshotId": "8e487f014c4805f3c57bafa0bb6381521642d2c1"
       },
       {
         "id": "safety-en-policies-and-engagement-community-principles",
@@ -32,7 +32,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "442999ee8349e0c7c1f9576debccd88000294077"
+        "snapshotId": "0bc3380603f238bf5ca03babe112382fa9ecf5c2"
       },
       {
         "id": "safety-en-policies-and-engagement-youth-safety",
@@ -47,7 +47,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "caaa165fca12109eb5658ab90cc5c2d355b798c0"
+        "snapshotId": "27e63784e8a704bb697e87e89b6a9211dd201f87"
       },
       {
         "id": "community-guidelines-en-safety-civility",
@@ -62,7 +62,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "bd066520aeafdbff47bf899c67a17cbd85b88e05"
+        "snapshotId": "6b2d2a9b626276e0088bfb50cb5496019f84a97d"
       },
       {
         "id": "community-guidelines-en-mental-behavioral-health",
@@ -77,7 +77,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4c06480b5537aa9bf429c9d0e5b6eaebf8776e52"
+        "snapshotId": "9f1eb2259bbbceebcfd5bd40b519b05384778915"
       },
       {
         "id": "community-guidelines-en-sensitive-mature-themes",
@@ -92,7 +92,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "cfbf086d9502a8c2c3976913f2025a11ca9bc8bc"
+        "snapshotId": "6b2eb156c204524c2ccccfb3e5731a50cc6f5ffe"
       },
       {
         "id": "community-guidelines-en-integrity-authenticity",
@@ -107,7 +107,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b116699bd50703142328395c3a2ab7e622855076"
+        "snapshotId": "17526250a1dd106fecacb7a242f180b631a3da71"
       },
       {
         "id": "community-guidelines-en-regulated-commercial-activities",
@@ -122,7 +122,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "95056068558741b9f31fc728608571935433bc37"
+        "snapshotId": "058fd1caab73d7074c4c4f527ae47438947fb62c"
       },
       {
         "id": "community-guidelines-en-privacy-security",
@@ -137,7 +137,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "21aa7222df4c10951536bd0a1922d4fd301208db"
+        "snapshotId": "7e8bd4f7e39d4a25055f29bab898986d8a6124ef"
       },
       {
         "id": "safety-en-policies-and-engagement-fyf-standards",
@@ -152,7 +152,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9e4a5635521ddd4863f21ba21f5284c4c8fb5836"
+        "snapshotId": "ea0ae24c7fa727a260c6facab807aa17881827d5"
       },
       {
         "id": "community-guidelines-en-accounts-features",
@@ -167,7 +167,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "2011fba1c79a48508a0ca3a11c3e866f0be6d698"
+        "snapshotId": "66b03cc62a29abdd7056bdd2b249e2005d178e9d"
       },
       {
         "id": "community-guidelines-en-enforcement",
@@ -182,8 +182,13 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "79ba1b8b6429c13bda4015736a0cc8e7f9b249bb"
+        "snapshotId": "47d6d99b787ffdff103382323ded075b93a44013"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/safety/en/policies-and-engagement/community-principles'"
+      ]
+    }
   }
 }
