@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-11-17T00:54:04.640Z",
+    "date": "2026-12-02T01:29:41.442Z",
     "serviceName": "LinkedIn",
     "sourceDocuments": [
       {
@@ -21,7 +21,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "63963df6c6bdb42903b174e15da14b66daf1cb51"
+        "snapshotId": "3865b54ccee527ec5c2d937c6547d780af2db888"
       },
       {
         "id": "help-linkedin-answer-a1342754",
@@ -40,7 +40,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "4e99dcb02db15631dc1859cde62400c3dff4fa9b"
+        "snapshotId": "7e3eb7955a2439c1699f715a4e9af2170f519e88"
       },
       {
         "id": "help-linkedin-answer-137369",
@@ -59,7 +59,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "86191c34ec23af807cc2503faf6fa1ad4dc8e744"
+        "snapshotId": "c9f71b23b1cf568a5c25c6eb1cf4bdf15cd83561"
       },
       {
         "id": "help-linkedin-answer-137374",
@@ -78,7 +78,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "6e5ff9865ba8467852bbc9495dc490c3ac36cbe4"
+        "snapshotId": "8e796d75e8cd54a16a2094867d31c8264d01eb8c"
       },
       {
         "id": "help-linkedin-answer-137373",
@@ -97,7 +97,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "fc9cbabc786247bc53d4e097b3ca77a4fe664818"
+        "snapshotId": "23347c0273e4a2e5ed6b6c99b96e25cb9ca0acd6"
       },
       {
         "id": "help-linkedin-answer-137375",
@@ -116,7 +116,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "6b8c624a6ed130318cf7b551c5c804433e015380"
+        "snapshotId": "2cb6010bfdea37ff3c83ec003642b2a3dd049753"
       },
       {
         "id": "help-linkedin-answer-137371",
@@ -135,7 +135,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "0b43201686f353792b58c1fbdcff602f9d4d3fe9"
+        "snapshotId": "bf7b7d8a7447633a5f3989d6cf2d0d2b9adeb145"
       },
       {
         "id": "help-linkedin-answer-a1377087",
@@ -154,7 +154,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "c22585a28711a059081f3e20787dd04ee96bd081"
+        "snapshotId": "09156a55ae7756b418c5a0636d5496a3aede9584"
       },
       {
         "id": "help-linkedin-answer-137377",
@@ -173,7 +173,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "f8ef9560dc0c887c85fbb417486b529b2d8c257b"
+        "snapshotId": "754e277e48445ec57d6911fcfbcee2edfdf000a3"
       },
       {
         "id": "help-linkedin-answer-137378",
@@ -192,7 +192,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "9b31ed4e8e4d0ed5e87f2f24dd34aca16e90cdd5"
+        "snapshotId": "af25b4bdcb5b22673f7ae9005538876873f9de09"
       },
       {
         "id": "help-linkedin-answer-137370",
@@ -211,7 +211,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "1051d95d24d649e35962a03dbd03651925baa9b7"
+        "snapshotId": "89628b781f43f4b207bbcd89602f8fb985dfcc3e"
       },
       {
         "id": "help-linkedin-answer-137376",
@@ -230,7 +230,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "b762db6516d6784623b9adf556f9df1801076a5e"
+        "snapshotId": "218d2c124caae80bacf12f36dcf3ad6044c2c1a3"
       },
       {
         "id": "help-linkedin-answer-137372",
@@ -249,8 +249,13 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "898bc8eb913d5770e60a81ec5d728c8769c61957"
+        "snapshotId": "dba13ffc53893bf0cd20e97f7475856d10d6bcef"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.linkedin.com/help/linkedin/answer/137374'"
+      ]
+    }
   }
 }
