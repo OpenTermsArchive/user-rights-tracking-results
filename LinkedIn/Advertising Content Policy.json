@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-11-17T00:54:12.918Z",
+    "date": "2026-12-02T01:29:48.335Z",
     "serviceName": "LinkedIn",
     "sourceDocuments": [
       {
@@ -28,7 +28,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "743bbdbccaf034229db61ee4c361d373e26cc118"
+        "snapshotId": "d24d7bc8328a7e83ba97972b6c3b9d82df32e266"
       },
       {
         "id": "help-lms-answer-12412",
@@ -54,7 +54,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "dc76eb44ef82e4bf43846fcd25707363931940f7"
+        "snapshotId": "b710101e707f0d347e88f966db16480e9096880b"
       },
       {
         "id": "help-lms-answer-a1592695",
@@ -80,7 +80,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "e7ed0f4c097cb2453e846035e8645cba167c7601"
+        "snapshotId": "404a022d1af1c922cacbff9efc99dbf0f895e11e"
       },
       {
         "id": "help-lms-answer-a8013156",
@@ -106,7 +106,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "1be0c520a3b8b1d13fb6c06801a9555310a5fa5f"
+        "snapshotId": "3fe4447fd4511631aba2efe93f113f6da033e6db"
       },
       {
         "id": "help-lms-answer-a7125167",
@@ -132,7 +132,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "a2e9e042d0786c00661f450b6cf31185d089565d"
+        "snapshotId": "bc18395f8568b60d9558482ad1cc68b189895679"
       },
       {
         "id": "help-lms-answer-a1320991",
@@ -158,7 +158,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "808dfbc7bb81b215cfe2357c43ffa6a1961b49e3"
+        "snapshotId": "9e1482cd43d27ec4dbcda912477c7a6b49478d97"
       },
       {
         "id": "help-lms-answer-a9357023",
@@ -184,7 +184,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "064cbb7e6a6812ef6316dc52f1a4a0858d88ab01"
+        "snapshotId": "b03319f88c62b5cd55f7e48d53c913de7a4abe4e"
       },
       {
         "id": "help-lms-answer-a6238495",
@@ -210,7 +210,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "0c5e3be6b078e5e4689e47046490552a2184c102"
+        "snapshotId": "d0f100342741d73605250e9c3ed701042610ecfc"
       },
       {
         "id": "help-lms-answer-a9401025",
@@ -236,7 +236,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "2ff65f35edd09e26773927ddfacc234e736b6b92"
+        "snapshotId": "3c35afd0fbe44963ea9774a8ca33d7d60477384a"
       },
       {
         "id": "help-lms-answer-a427089",
@@ -262,7 +262,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "23e103889ab08e60cd7620ffd2a2b3c8b7b3dbee"
+        "snapshotId": "2810692a823139ee0588fd372963c7ea02ab8962"
       },
       {
         "id": "help-lms-answer-a7171708",
@@ -288,8 +288,17 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "27a5fd79fab686a693f5843f3808aa9335fa3902"
+        "snapshotId": "88102c77381dfc2cd4b5b062e614ec5fe28fccc5"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.linkedin.com/help/lms/answer/12412'",
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.linkedin.com/help/lms/answer/a1592695'",
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.linkedin.com/help/lms/answer/a8013156'",
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.linkedin.com/help/lms/answer/a1320991'",
+        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.linkedin.com/help/lms/answer/a9401025'"
+      ]
+    }
   }
 }
