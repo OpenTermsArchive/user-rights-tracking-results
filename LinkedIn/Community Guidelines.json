@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-02T01:29:41.442Z",
+    "date": "2026-12-02T13:04:42.199Z",
     "serviceName": "LinkedIn",
     "sourceDocuments": [
       {
@@ -21,7 +21,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "3865b54ccee527ec5c2d937c6547d780af2db888"
+        "snapshotId": "c2e9cca8b8c3279a48bc9dd0997cc00be9efad0a"
       },
       {
         "id": "help-linkedin-answer-a1342754",
@@ -40,7 +40,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "7e3eb7955a2439c1699f715a4e9af2170f519e88"
+        "snapshotId": "9617e265dc1bf8b840bedcdd7c2023313f065180"
       },
       {
         "id": "help-linkedin-answer-137369",
@@ -59,7 +59,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "c9f71b23b1cf568a5c25c6eb1cf4bdf15cd83561"
+        "snapshotId": "e5634165f7d5811fd6780aef156b5b1aea4a5c28"
       },
       {
         "id": "help-linkedin-answer-137374",
@@ -78,7 +78,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "8e796d75e8cd54a16a2094867d31c8264d01eb8c"
+        "snapshotId": "180021225a32d52a69ddffeaa4611dcda8012796"
       },
       {
         "id": "help-linkedin-answer-137373",
@@ -97,7 +97,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "23347c0273e4a2e5ed6b6c99b96e25cb9ca0acd6"
+        "snapshotId": "fb885d66e97d397a75c82c20049a7ebd3193e208"
       },
       {
         "id": "help-linkedin-answer-137375",
@@ -116,7 +116,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "2cb6010bfdea37ff3c83ec003642b2a3dd049753"
+        "snapshotId": "33ff5d027c935646b7b659652c1a2952779ae2bf"
       },
       {
         "id": "help-linkedin-answer-137371",
@@ -135,7 +135,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "bf7b7d8a7447633a5f3989d6cf2d0d2b9adeb145"
+        "snapshotId": "41285f396e9d294d77a2298f87e27f956488ebd9"
       },
       {
         "id": "help-linkedin-answer-a1377087",
@@ -154,7 +154,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "09156a55ae7756b418c5a0636d5496a3aede9584"
+        "snapshotId": "5180b8799d0c5a057d7ec1b94307c16195d67919"
       },
       {
         "id": "help-linkedin-answer-137377",
@@ -173,7 +173,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "754e277e48445ec57d6911fcfbcee2edfdf000a3"
+        "snapshotId": "ea6d90ffe0d80683ff6f4396bb320174b8a9badf"
       },
       {
         "id": "help-linkedin-answer-137378",
@@ -192,7 +192,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "af25b4bdcb5b22673f7ae9005538876873f9de09"
+        "snapshotId": "80418fbd90b5a6677279ec1142504b481a0923e1"
       },
       {
         "id": "help-linkedin-answer-137370",
@@ -211,7 +211,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "89628b781f43f4b207bbcd89602f8fb985dfcc3e"
+        "snapshotId": "37c9373b6f4e10fc482d296fc58f713c0552f00f"
       },
       {
         "id": "help-linkedin-answer-137376",
@@ -230,7 +230,7 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "218d2c124caae80bacf12f36dcf3ad6044c2c1a3"
+        "snapshotId": "58759149566b5ac22c3906b56b797833c2cd4a88"
       },
       {
         "id": "help-linkedin-answer-137372",
@@ -249,13 +249,8 @@
           "moveBoldOutsideLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "dba13ffc53893bf0cd20e97f7475856d10d6bcef"
+        "snapshotId": "6f52cc9f1819ecf7216c9b99a270ab0d6361daab"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.linkedin.com/help/linkedin/answer/137374'"
-      ]
-    }
+    ]
   }
 }
