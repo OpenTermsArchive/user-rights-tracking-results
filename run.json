@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-4bb683c8-1493-43a2-885a-c230f8aac431",
+  "runId": "ota-run-903e4440-1d87-45ca-bb36-fdd70a9cac19",
   "collectionId": "user-rights",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-04T00:30:04.172Z",
-    "endDate": "2026-12-04T01:04:37.397Z",
+    "startDate": "2026-12-04T12:30:03.455Z",
+    "endDate": null,
     "engineVersion": "17.0.1",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "96156457316de0b333150af583257e50b6d36e6f",
@@ -14,31 +14,17 @@
     "terms": 36
   },
   "tracked": {
-    "ok": 33,
-    "failed": 3
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 36,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
     "newFailures": [],
-    "recoveries": [
-      {
-        "serviceId": "Facebook",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Facebook",
-        "termsType": "Community Guidelines"
-      }
-    ],
-    "reasonChanges": [
-      {
-        "serviceId": "Facebook",
-        "termsType": "Advertising Content Policy"
-      }
-    ]
+    "recoveries": [],
+    "reasonChanges": []
   },
   "transientErrors": 0
 }
