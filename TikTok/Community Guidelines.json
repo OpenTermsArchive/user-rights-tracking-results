@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-05T01:03:24.127Z",
+    "date": "2026-12-05T13:14:10.006Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -184,6 +184,11 @@
         "mimeType": "text/html",
         "snapshotId": "e50ff3d5621f06a94f3c3c752acba85a8fe246ee"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.tiktok.com/community-guidelines/en/accounts-features/'"
+      ]
+    }
   }
 }
