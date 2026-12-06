@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-06T00:35:51.041Z",
+    "date": "2026-12-06T12:37:34.769Z",
     "serviceName": "Facebook",
     "sourceDocuments": [
       {
@@ -34,7 +34,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "27f8e055f4b80753b188a27a65cd3aa7772aaee3"
+        "snapshotId": "f68fe2b6374c619a181494f4a7b0a6998aaac9b4"
       },
       {
         "id": "policies-community-standards-violence-incitement",
@@ -66,7 +66,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d677165793e13a2c73514cdeced507343a40f34b"
+        "snapshotId": "6d4254c8e283116bf2ac94cc18bc810a75bb5412"
       },
       {
         "id": "policies-community-standards-dangerous-individuals-organizations",
@@ -98,7 +98,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "cfa6798dd6b86b33680c47a6b21ddf272b75984f"
+        "snapshotId": "1593b6f86d97fad854335899fff29636a9744a15"
       },
       {
         "id": "policies-community-standards-coordinating-harm-publicizing-crime",
@@ -130,7 +130,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "2ec85ada2d7535d31f97556bee6b06cb0c3f4472"
+        "snapshotId": "e745ae01c05c02641dcbd9cdbc2166ea8369dc5d"
       },
       {
         "id": "policies-community-standards-regulated-goods",
@@ -162,7 +162,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "13f5972944e7d4f35f6e46092c7c8aa060456437"
+        "snapshotId": "e79e75cc834be2ba78b3ced92dd8dce72b224ee3"
       },
       {
         "id": "policies-community-standards-prohibited-commercial-practices",
@@ -194,7 +194,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "26e809524865c0e0afeb095c273bec5652a33d11"
+        "snapshotId": "b2838282df3b02372bf6d53ad395ed84c2415278"
       },
       {
         "id": "policies-community-standards-suicide-self-injury",
@@ -226,7 +226,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4fe02a020eaff9638a5118e729518dd7162772de"
+        "snapshotId": "ff78b7e2f1cd607b08e793490c234c5a7fdd2a22"
       },
       {
         "id": "policies-community-standards-child-sexual-exploitation-abuse-nudity",
@@ -258,7 +258,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "591f11d00aee3109f9c56769dfb5fc2bc893f1cb"
+        "snapshotId": "b7b423a096187efee52924c1180647c53070f2d9"
       },
       {
         "id": "policies-community-standards-sexual-exploitation-adults",
@@ -290,7 +290,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "bf2da1d608f6d6d530b9f43e94f0c76f8add67d2"
+        "snapshotId": "81e8c3ff307fe051bf70a333897ff02aa6054e8a"
       },
       {
         "id": "policies-community-standards-bullying-harassment",
@@ -322,7 +322,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b689dcc1740ebf4b6267ffdd4d903882132ae95a"
+        "snapshotId": "6c68b7759398cf2e7569abf9875fe383fc1c6966"
       },
       {
         "id": "policies-community-standards-human-exploitation",
@@ -354,7 +354,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "2fabdcc67909636ee960a9058587407be68505f7"
+        "snapshotId": "71bbdd49fe28c3a962054d939a0dbb87c9e36304"
       },
       {
         "id": "policies-community-standards-privacy-violations-image-privacy-rights",
@@ -386,7 +386,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b32cebc81a650eb1f7f3efcbb324c7d07de7b92b"
+        "snapshotId": "803fb8dea4100bf1a3fb307a6531d2c63115ad05"
       },
       {
         "id": "policies-community-standards-hate-speech",
@@ -418,7 +418,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "44a2563addfed7a010d337fd8a8ee6a93b791e33"
+        "snapshotId": "83302d5d66398b77d91af1c2f1368c606a095457"
       },
       {
         "id": "policies-community-standards-violent-graphic-content",
@@ -450,7 +450,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8fc4a9ae12eab0294b1bec5dddbef25505e167b9"
+        "snapshotId": "be6af4458ff705cb23c7e4615244ab31f0854345"
       },
       {
         "id": "policies-community-standards-adult-nudity-sexual-activity",
@@ -482,7 +482,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f792615fb69c3c9226cc79dde6fac429ff448ae8"
+        "snapshotId": "202f5f97e4c44e137fa57a8c6c86205316c9c94d"
       },
       {
         "id": "policies-community-standards-sexual-solicitation",
@@ -514,7 +514,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "893a6dcbd33882b3441153ec8d0f71737ac226b2"
+        "snapshotId": "285e0879d406e2d274dc4cd920a99d7894584208"
       },
       {
         "id": "policies-community-standards-account-integrity",
@@ -546,7 +546,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "5f53c7181d99e5d1f0b774234f3a2911a8549b18"
+        "snapshotId": "3ce7f24073a955b87fa02c52ed4c6fd2b267806c"
       },
       {
         "id": "policies-community-standards-authentic-identity-representation",
@@ -578,7 +578,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d7b7ec761bf5071cebf25052304baf7f614230de"
+        "snapshotId": "27039441d19b1cb3efc2172b13c335cedefce277"
       },
       {
         "id": "policies-community-standards-spam",
@@ -610,7 +610,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b0b466fa7b866bf02ab8f945aff7f31cfc6cf3e1"
+        "snapshotId": "92b2cfdfa5c8fa7cd2c7bc770431734f7c22dec9"
       },
       {
         "id": "policies-community-standards-cybersecurity",
@@ -641,8 +641,8 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "eff1e0e1e9b2b92ee61b328118b1765c2019bdce"
       },
       {
         "id": "policies-community-standards-inauthentic-behavior",
@@ -673,8 +673,8 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "c90413b34b4a17fec28aaa6abfbf97a580bff05a"
       },
       {
         "id": "policies-community-standards-misinformation",
@@ -705,8 +705,8 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "532cf4b9ce37ea881b6f51cf4c98e2e59176428f"
       },
       {
         "id": "policies-community-standards-memorialization",
@@ -737,8 +737,8 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "c1a472435a5b52b354dac610246582a06b889411"
       },
       {
         "id": "policies-community-standards-intellectual-property",
@@ -769,8 +769,8 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "9292ad5534ca7707fdf68bb272bd2e28a717ec27"
       },
       {
         "id": "policies-community-standards-meta-intellectual-property",
@@ -801,8 +801,8 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "e4079d4784495d88ad29a65c014e9f9a09f87b55"
       },
       {
         "id": "policies-community-standards-additional-protection-minors",
@@ -833,8 +833,8 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "8990549cde18ef2d6c7a3bba6c0f3b7be39ff2d5"
       },
       {
         "id": "policies-community-standards-locally-illegal-products-services",
@@ -865,8 +865,8 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "5820f45f7a6d4234ee75291f9d1e0ad2e0f0fc31"
       },
       {
         "id": "policies-community-standards-user-requests",
@@ -897,8 +897,8 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "cce91fe7f2cc291006f7738bcfb113c090bd41c5"
       },
       {
         "id": "help-1257205004624246",
@@ -927,7 +927,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e3a79463ae102258bdead4cbf1fcf71cae7f5cc4"
+        "snapshotId": "49752a7c3f382f3a609909b93be2744dcf84df54"
       },
       {
         "id": "policies_center-pages_groups_events",
@@ -960,19 +960,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "799031702b95fbf266ca225d7c89b0f4bf4cf96d"
+        "snapshotId": "98434da0cca7a84ec11ece061b19c723fc30d57e"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/community-standards/cybersecurity/'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/community-standards/inauthentic-behavior/'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/community-standards/misinformation/'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/community-standards/memorialization/'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/community-standards/intellectual-property/'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/community-standards/meta-intellectual-property/'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/community-standards/additional-protection-minors/'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/community-standards/locally-illegal-products-services/'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/community-standards/user-requests/'"
     ]
   }
 }
