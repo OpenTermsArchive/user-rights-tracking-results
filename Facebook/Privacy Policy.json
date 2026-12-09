@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-08T12:30:40.297Z",
+    "date": "2026-12-09T00:31:16.585Z",
     "serviceName": "Facebook",
     "sourceDocuments": [
       {
@@ -28,7 +28,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "7655fe243c15c0bf358a30ca54a2e4641379029f"
+        "snapshotId": "82e3d120d0e8b78e59a42645b897828f7ca38c77"
       },
       {
         "id": "privacy-genai",
@@ -53,7 +53,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "0c1a5fafdf2167a7e73a60092252ac2848ce38a8"
+        "snapshotId": "04b14f87cfc9d9ab533878c6980de3e53300dffe"
       },
       {
         "id": "policies-other-policies-meta-ai-verification-terms",
@@ -84,8 +84,8 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "b45edb3269d26d7ace02d18e034204f5c0bb598c"
       },
       {
         "id": "legal-meta-AI-disclosures",
@@ -108,11 +108,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6cb25757d907eaf9dd6d96794e865dfa26368de9"
+        "snapshotId": "99b966d289d9ad6f4e61f87b89d936e45fe9c270"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/other-policies/meta-ai-verification-terms'"
     ]
   }
 }
