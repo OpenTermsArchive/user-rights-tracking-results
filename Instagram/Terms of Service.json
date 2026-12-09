@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-09-29T22:49:03.125Z",
+    "date": "2026-12-09T00:47:52.308Z",
     "serviceName": "Instagram",
     "sourceDocuments": [
       {
@@ -17,11 +17,12 @@
           "[aria-label=\"Copy link\"]",
           "[aria-hidden=\"true\"]",
           "[data-type=\"hscroll-child\"]",
-          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])",
+          "#help-center-faq-page-container > div > div:has(h1) div:has(h1) ~ div:has([role=\"button\"]:not([aria-label]))"
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9190d158765047a628550fe040b8eff9f8eb1d4f"
+        "snapshotId": "ef25c31b5bdcf17336907b3f2ee7ddbcef8f43f3"
       },
       {
         "id": "legal-eu-ai-terms",
@@ -39,11 +40,12 @@
           "[aria-label=\"Copy link\"]",
           "[aria-hidden=\"true\"]",
           "[data-type=\"hscroll-child\"]",
-          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])",
+          "#help-center-faq-page-container > div > div:has(h1) div:has(h1) ~ div:has([role=\"button\"]:not([aria-label]))"
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "30eb970e1dc4b38573e073c0e8d6d5a0bf835390"
+        "snapshotId": "042817b647053e081a1b595b1209f28c94c87281"
       }
     ]
   }
