@@ -1,12 +1,12 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-09-29T22:30:25.336Z",
+    "date": "2026-12-09T12:30:27.022Z",
     "serviceName": "Facebook",
     "sourceDocuments": [
       {
         "id": "legal-terms-plain_text_terms",
-        "fetch": "https://mbasic.facebook.com/legal/terms/plain_text_terms/",
+        "fetch": "https://mbasic.facebook.com/legal/terms/plain_text_terms/?locale=en_GB",
         "select": [
           "[role=\"main\"]"
         ],
@@ -19,17 +19,18 @@
             "removeQueryParams": [
               "h",
               "_nc_gid",
-              "oh"
+              "oh",
+              "locale2"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "bb11b9df333d9f61028fb732e21a49b1d03bd33d"
+        "snapshotId": "d8c1bcbd85afd641c0a4b0d59e2ce5e35834d52c"
       },
       {
         "id": "legal-eu-ai-terms",
-        "fetch": "https://mbasic.facebook.com/legal/eu-ai-terms",
+        "fetch": "https://mbasic.facebook.com/legal/eu-ai-terms?locale=en_GB",
         "select": [
           "[role=\"main\"]"
         ],
@@ -42,13 +43,14 @@
             "removeQueryParams": [
               "h",
               "_nc_gid",
-              "oh"
+              "oh",
+              "locale2"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e95086a5110131ba22a19002917f5f8532b94545"
+        "snapshotId": "efc708c1d24aad8cb928a462de22cd13c2a32599"
       }
     ]
   }
