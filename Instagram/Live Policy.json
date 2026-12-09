@@ -1,12 +1,12 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-09T00:54:29.606Z",
+    "date": "2026-12-09T12:53:10.455Z",
     "serviceName": "Instagram",
     "sourceDocuments": [
       {
         "id": "help-instagram-163366675115842",
-        "fetch": "https://www.facebook.com/help/instagram/163366675115842/",
+        "fetch": "https://www.facebook.com/help/instagram/163366675115842/?locale=en_GB",
         "select": "[role=\"main\"]",
         "remove": [
           "[role=\"navigation\"]",
@@ -29,7 +29,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ced9be7e934d13ea6686c321747eeda9bf65aede"
+        "snapshotId": "c48201a18ccf74646a443931ab4e15a39e835d3e"
       }
     ]
   }
