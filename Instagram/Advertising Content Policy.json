@@ -1,12 +1,12 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-09T01:02:49.551Z",
+    "date": "2026-12-09T12:55:41.868Z",
     "serviceName": "Instagram",
     "sourceDocuments": [
       {
         "id": "policies-ad-standards",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -34,11 +34,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "0fa1d77c0c61a062ea4054275518cf0bbf289eca"
+        "snapshotId": "28bede376198debb83c5160b6c2f7db2e2244eff"
       },
       {
         "id": "policies-ad-standards-objectionable-content-child-sexual-exploitation-abuse-nudity",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/child-sexual-exploitation-abuse-nudity/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/child-sexual-exploitation-abuse-nudity/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -65,12 +65,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "db8bbb4c42b621b99a928eaf0c6a75852f09b4d6"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-unacceptable-content-dangerous-orgs-individuals",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/dangerous-orgs-individuals/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/dangerous-orgs-individuals/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -97,12 +97,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "805dc7c5fe0084189bc224cd24049cc7d7a2b24c"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-unacceptable-content-coordinating-harm-and-promoting-crime",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/coordinating-harm-and-promoting-crime/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/coordinating-harm-and-promoting-crime/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -129,12 +129,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "ff7d68ae75cca388e7af7de959c414bbf0c2e6f3"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-unacceptable-content-discriminatory-practices",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/discriminatory-practices/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/discriminatory-practices/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -161,12 +161,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "1fc4f59ef03b2d8994250eeac39317c71ba79234"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-unacceptable-content-hateful-conduct",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/hateful-conduct/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/hateful-conduct/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -193,12 +193,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "d7a3d00fcd2df1d9cb2d0b78ee9964543defe1a8"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-unacceptable-content-human-exploitation",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/human-exploitation/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/human-exploitation/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -225,12 +225,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "be24cc5a793ed73744f1edbde0d2f00a80684c47"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-unacceptable-content-locally-illegal-products-services",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/locally-illegal-products-services/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/locally-illegal-products-services/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -257,12 +257,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "50ae115430efde4994dca0da58709e93850e7396"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-unacceptable-content-misinformation",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/misinformation/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/misinformation/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -289,12 +289,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "beb28a09cbf29dba80a8c3af4ea745e690a6da03"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-unacceptable-content-vaccine-discouragement",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/vaccine-discouragement/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/vaccine-discouragement/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -321,12 +321,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "ac270235ecb6324afa2891f11586ca0b4f78b4dc"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-deceptive-content-prohibited-commercial-practices",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/deceptive-content/prohibited-commercial-practices/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/deceptive-content/prohibited-commercial-practices/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -353,12 +353,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "f0dde9a39836bc36a6fdedb5a00c6ca2ef5cca10"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-alcohol",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/alcohol/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/alcohol/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -385,12 +385,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "e836316d53c809a9ec0c6580b6d7233125db0a10"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-commercial-exploitation-of-crises-and-controversial-events",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/commercial-exploitation-of-crises-and-controversial-events/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/commercial-exploitation-of-crises-and-controversial-events/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -417,12 +417,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "b99723cd476c435197c715be328c5dc32d422e14"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-dating-ads",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/dating-ads/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/dating-ads/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -449,12 +449,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "e13948800985014da3fa71c71eea14582d99239f"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-hazardous-goods-materials",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/hazardous-goods-materials/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/hazardous-goods-materials/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -481,12 +481,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "35bccc4f9d0a454e014ccc8e8b489b4f4c3ff230"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-health-wellness",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -513,12 +513,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "dd23ab704c7a12bf06bdc999c56d83f51080f15e"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-historical-artifacts",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/historical-artifacts/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/historical-artifacts/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -545,12 +545,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "b07ce9e8424eda3a949be3cbe85a68d209d05644"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-bodily-parts-and-fluid",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/bodily-parts-and-fluid/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/bodily-parts-and-fluid/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -577,12 +577,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "e95638d4cfdfc11cb3325236d1fa370bccdf6f6c"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-live-endangered-nonendangered-animals",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/live-endangered-nonendangered-animals/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/live-endangered-nonendangered-animals/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -609,12 +609,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "07be3c0fdb1127ecbeaeb2b1a83632a5f72612d6"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-tobacco-related-products",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/tobacco-related-products/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/tobacco-related-products/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -641,12 +641,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "679f1338022d6996ed198eab7a74c7513e13d4ee"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-weapons-ammunitions-explosives",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/weapons-ammunitions-explosives/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/weapons-ammunitions-explosives/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -673,12 +673,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "30cb35adfe23d48d6366306f89539bb168dc365f"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-drugs-pharmaceuticals",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/drugs-pharmaceuticals/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/drugs-pharmaceuticals/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -705,12 +705,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "b7c97f5c758aa9d40a7e64c8a1a6fef0dbe1d4d7"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-drug-alcohol-addiction-treatment",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/drug-alcohol-addiction-treatment/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/drug-alcohol-addiction-treatment/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -737,12 +737,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "2361c6201cb1110ff5368e207f130cdd2074cda9"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-financial-services",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/financial-services/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/financial-services/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -769,12 +769,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "25721c6ea747ca290be0881c256ea6eb25721213"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-cryptocurrency-products-and-services",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/cryptocurrency-products-and-services/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/cryptocurrency-products-and-services/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -801,12 +801,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "709071eb2e9909acecd0cd24afdc60e358e95b69"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-gambling-games",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/gambling-games/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/gambling-games/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -833,12 +833,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "7a29f478baa335e2a0a9208ef0784fc17b8273eb"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-prohibited-documents-and-financial-services",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/prohibited-documents-and-financial-services/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/prohibited-documents-and-financial-services/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -865,12 +865,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "1ca711530c12e7d49af45aba5c212a99e1e835c7"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-objectionable-content-adult-nudity-and-sexual-activity",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-nudity-and-sexual-activity/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-nudity-and-sexual-activity/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -897,12 +897,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "da806d85e519e46355eb7f7f065015cc7d4e5deb"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-objectionable-content-adult-sexual-exploitation",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-sexual-exploitation/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-sexual-exploitation/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -929,12 +929,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "bff302ab2b0258387c919ce5f4cbdc5f8ee6b3fa"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-objectionable-content-adult-sexual-solicitation-and-sexually-explicit-language",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-sexual-solicitation-and-sexually-explicit-language/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-sexual-solicitation-and-sexually-explicit-language/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -961,12 +961,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "2fa255ef51f6d0166ff1e5ad4e61bb8d9cc584d3"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-objectionable-content-bullying-harassment",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/bullying-harassment/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/bullying-harassment/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -993,12 +993,12 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "6ed79fd0ef749b16338ae68067d5a1e0a03e0118"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-ad-standards-objectionable-content-profanity",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/profanity/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/profanity/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1030,7 +1030,7 @@
       },
       {
         "id": "policies-ad-standards-objectionable-content-privacy-violations-personal-attributes",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1062,7 +1062,7 @@
       },
       {
         "id": "policies-ad-standards-objectionable-content-violent-graphic-content",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/violent-graphic-content/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/violent-graphic-content/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1094,7 +1094,7 @@
       },
       {
         "id": "policies-ad-standards-objectionable-content-suicide-selfinjury-eating-disorders",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/suicide-selfinjury-eating-disorders/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/suicide-selfinjury-eating-disorders/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1126,7 +1126,7 @@
       },
       {
         "id": "policies-ad-standards-intellectual-property-infringement-third-party-infringement",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/intellectual-property-infringement/third-party-infringement/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/intellectual-property-infringement/third-party-infringement/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1158,7 +1158,7 @@
       },
       {
         "id": "policies-ad-standards-intellectual-property-infringement-Using-Meta-Intellectual-Property-Licenses",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/intellectual-property-infringement/Using-Meta-Intellectual-Property-Licenses/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/intellectual-property-infringement/Using-Meta-Intellectual-Property-Licenses/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1190,7 +1190,7 @@
       },
       {
         "id": "policies-ad-standards-SIEP-advertising-SIEP",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/SIEP-advertising/SIEP/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/SIEP-advertising/SIEP/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1222,7 +1222,7 @@
       },
       {
         "id": "policies-ad-standards-business-assets-account-integrity",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/account-integrity/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/account-integrity/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1254,7 +1254,7 @@
       },
       {
         "id": "policies-ad-standards-business-assets-inauthentic-behavior",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/inauthentic-behavior/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/inauthentic-behavior/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1286,7 +1286,7 @@
       },
       {
         "id": "policies-ad-standards-business-assets-Cybersecurity",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/Cybersecurity/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/Cybersecurity/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1318,7 +1318,7 @@
       },
       {
         "id": "policies-ad-standards-business-assets-spam",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/spam/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/spam/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1350,7 +1350,7 @@
       },
       {
         "id": "policies-ad-standards-business-assets-user-requests",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/user-requests/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/user-requests/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1382,7 +1382,7 @@
       },
       {
         "id": "policies-ad-standards-community-standards",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/community-standards/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/community-standards/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1410,11 +1410,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ba2d43263e966e68e513d154d646cc918934e10b"
+        "snapshotId": "3d52311be1ac66ad51595f8cdd9a178a059ed15c"
       },
       {
         "id": "business-help-975570072950669",
-        "fetch": "https://www.facebook.com/business/help/975570072950669?id=434838534925385",
+        "fetch": "https://www.facebook.com/business/help/975570072950669?locale=en_GB",
         "select": [
           "#redesign-headers",
           "#faq-page"
@@ -1437,11 +1437,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "22007f81b23f3bbaabc33e53fb4f55371b542630"
+        "snapshotId": "000bb70023981fa35c31bdeabf3752d9048efab6"
       },
       {
         "id": "business-help-399587795372584",
-        "fetch": "https://www.facebook.com/business/help/399587795372584",
+        "fetch": "https://www.facebook.com/business/help/399587795372584?locale=en_GB",
         "select": [
           "#redesign-headers",
           "#faq-page"
@@ -1464,22 +1464,52 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "25eb76a0f6d4c5fb2ccadfdd214e08b5c8c51188"
+        "snapshotId": "1ccacdeeb60103f0e87e8a9af12dc19672dddedf"
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/objectionable-content/profanity/'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/objectionable-content/violent-graphic-content/'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/objectionable-content/suicide-selfinjury-eating-disorders/'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/intellectual-property-infringement/third-party-infringement/'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/intellectual-property-infringement/Using-Meta-Intellectual-Property-Licenses/'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/SIEP-advertising/SIEP/'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/business-assets/account-integrity/'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/business-assets/inauthentic-behavior/'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/business-assets/Cybersecurity/'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/business-assets/spam/'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/business-assets/user-requests/'"
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/objectionable-content/child-sexual-exploitation-abuse-nudity/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/unacceptable-content/dangerous-orgs-individuals/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/unacceptable-content/coordinating-harm-and-promoting-crime/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/unacceptable-content/discriminatory-practices/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/unacceptable-content/hateful-conduct/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/unacceptable-content/human-exploitation/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/unacceptable-content/locally-illegal-products-services/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/unacceptable-content/misinformation/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/unacceptable-content/vaccine-discouragement/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/deceptive-content/prohibited-commercial-practices/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/restricted-goods-services/alcohol/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/restricted-goods-services/commercial-exploitation-of-crises-and-controversial-events/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/restricted-goods-services/dating-ads/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/restricted-goods-services/hazardous-goods-materials/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/restricted-goods-services/historical-artifacts/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/restricted-goods-services/bodily-parts-and-fluid/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/restricted-goods-services/live-endangered-nonendangered-animals/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/restricted-goods-services/tobacco-related-products/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/restricted-goods-services/weapons-ammunitions-explosives/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/restricted-goods-services/drugs-pharmaceuticals/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/restricted-goods-services/drug-alcohol-addiction-treatment/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/restricted-goods-services/financial-services/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/restricted-goods-services/cryptocurrency-products-and-services/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/restricted-goods-services/gambling-games/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/restricted-goods-services/prohibited-documents-and-financial-services/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-nudity-and-sexual-activity/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-sexual-exploitation/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-sexual-solicitation-and-sexually-explicit-language/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/objectionable-content/bullying-harassment/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/objectionable-content/profanity/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/objectionable-content/violent-graphic-content/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/objectionable-content/suicide-selfinjury-eating-disorders/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/intellectual-property-infringement/third-party-infringement/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/intellectual-property-infringement/Using-Meta-Intellectual-Property-Licenses/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/SIEP-advertising/SIEP/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/business-assets/account-integrity/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/business-assets/inauthentic-behavior/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/business-assets/Cybersecurity/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/business-assets/spam/?locale=en_GB'",
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://transparency.meta.com/policies/ad-standards/business-assets/user-requests/?locale=en_GB'"
     ]
   }
 }
