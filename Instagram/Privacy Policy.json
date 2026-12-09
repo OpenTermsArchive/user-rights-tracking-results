@@ -1,12 +1,12 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-09-30T10:48:26.280Z",
+    "date": "2026-12-09T12:48:33.201Z",
     "serviceName": "Instagram",
     "sourceDocuments": [
       {
         "id": "policy",
-        "fetch": "https://privacycenter.instagram.com/policy",
+        "fetch": "https://privacycenter.instagram.com/policy?locale=en_GB",
         "select": [
           "[id^=\"mount_\"]"
         ],
@@ -23,7 +23,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "acc6a74637570df81aa2f950ce63c9555f8454a8"
+        "snapshotId": "730e5540d9f2606702f49ab7fa853089da74d1b6"
       }
     ]
   }
