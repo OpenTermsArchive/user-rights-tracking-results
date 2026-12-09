@@ -1,12 +1,12 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-09T00:47:27.795Z",
+    "date": "2026-12-09T12:47:53.342Z",
     "serviceName": "Facebook",
     "sourceDocuments": [
       {
         "id": "policies-ad-standards",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -34,11 +34,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "77bfd8629c17b724394fb286aa59bbb84451627f"
+        "snapshotId": "2cc9270bae71ae7ea9b18a3d33e56709f7e677e8"
       },
       {
         "id": "policies-ad-standards-objectionable-content-child-sexual-exploitation-abuse-nudity",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/child-sexual-exploitation-abuse-nudity/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/child-sexual-exploitation-abuse-nudity/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -66,11 +66,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f543dfc8910df9b4a62941aa245bdc74484077a7"
+        "snapshotId": "71516f2f1d5fe95d25c45a37701b1348a380db9f"
       },
       {
         "id": "policies-ad-standards-unacceptable-content-dangerous-orgs-individuals",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/dangerous-orgs-individuals/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/dangerous-orgs-individuals/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -98,11 +98,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "fdd50f7341c0e2d4c331e0e81629ebbff36e8416"
+        "snapshotId": "ab1133c9e589a57dac99f51f6869d6b2a599740c"
       },
       {
         "id": "policies-ad-standards-unacceptable-content-coordinating-harm-and-promoting-crime",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/coordinating-harm-and-promoting-crime/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/coordinating-harm-and-promoting-crime/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -130,11 +130,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a52d895122d14526ade70113ae51a9e00e74bd24"
+        "snapshotId": "e5a51e97bb598ede11b0ba1c4b0dbfc468ea8980"
       },
       {
         "id": "policies-ad-standards-unacceptable-content-discriminatory-practices",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/discriminatory-practices/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/discriminatory-practices/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -162,11 +162,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "cfdfbfb96e2cf123703b7d4d602cf2bb22a85e22"
+        "snapshotId": "169876c1b39aaee4c5be424e60e173c6a62937cc"
       },
       {
         "id": "policies-ad-standards-unacceptable-content-hateful-conduct",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/hateful-conduct/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/hateful-conduct/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -194,11 +194,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "905dfd5ae57bc2a47d40e7a5b3f09a83f83ef262"
+        "snapshotId": "13b3735fc96cd0ec48c8db0d12f20cf20618b12c"
       },
       {
         "id": "policies-ad-standards-unacceptable-content-human-exploitation",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/human-exploitation/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/human-exploitation/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -226,11 +226,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d748824195bb05638e5b8e29c39ca150b1c4568e"
+        "snapshotId": "87a56edad5b75812d940629d228d7e51ec68d1ab"
       },
       {
         "id": "policies-ad-standards-unacceptable-content-locally-illegal-products-services",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/locally-illegal-products-services/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/locally-illegal-products-services/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -258,11 +258,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "888d040a96945ea78e1b9052363c506ddccb84b1"
+        "snapshotId": "aed247dc9dad91408d5416125e966314c88e68d9"
       },
       {
         "id": "policies-ad-standards-unacceptable-content-misinformation",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/misinformation/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/misinformation/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -290,11 +290,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "09db013ad73baac09450b922c02464d5506dc0da"
+        "snapshotId": "4408ab5bba548f3f6dd2293234b4514e9a2bd929"
       },
       {
         "id": "policies-ad-standards-unacceptable-content-vaccine-discouragement",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/vaccine-discouragement/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/vaccine-discouragement/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -322,11 +322,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "07925ee70968dc619bfa49fcd1b0138c23862f03"
+        "snapshotId": "77ca774cf45103d0a80e2e345b1a177ddd6abba2"
       },
       {
         "id": "policies-ad-standards-deceptive-content-prohibited-commercial-practices",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/deceptive-content/prohibited-commercial-practices/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/deceptive-content/prohibited-commercial-practices/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -354,11 +354,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "31cc810f035b4115da9c4878843ea3b2749a4768"
+        "snapshotId": "f2aba7cb13991ecd21da6f3b04dd3b83706c2d66"
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-alcohol",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/alcohol/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/alcohol/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -386,11 +386,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "810462d4abf001e2c887ebd6fca0f6b1843cbaec"
+        "snapshotId": "7edc4d31f897b082d96592389d3ddb258184bec5"
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-commercial-exploitation-of-crises-and-controversial-events",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/commercial-exploitation-of-crises-and-controversial-events/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/commercial-exploitation-of-crises-and-controversial-events/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -418,11 +418,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b42856d50ba9084c483c0f9afdab731ee046d489"
+        "snapshotId": "a39d33d23f556fd4b8f33e8ededf332f67fb3cb9"
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-dating-ads",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/dating-ads/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/dating-ads/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -450,11 +450,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "86c62a6e1ef17aaade584bc23e451b2538fb7dc9"
+        "snapshotId": "a6d1cdaad0636d16e42b07f9d83cab9e760cbe58"
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-hazardous-goods-materials",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/hazardous-goods-materials/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/hazardous-goods-materials/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -482,11 +482,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3b4dc72920e2d6175086efca75ff65c48f43a918"
+        "snapshotId": "ab6c56e8f25901d5da8302279157a27d0109a437"
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-health-wellness",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -514,11 +514,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9e303523201db960601e544241a37ed81a31727e"
+        "snapshotId": "35301caa741dd853a0dd586f4eb26741c24e56bb"
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-historical-artifacts",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/historical-artifacts/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/historical-artifacts/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -546,11 +546,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4677cbea76823a6b199d3e2811b6d878bad90990"
+        "snapshotId": "9ebf53df76c8823bb5ce15fb1d55ee9441468839"
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-bodily-parts-and-fluid",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/bodily-parts-and-fluid/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/bodily-parts-and-fluid/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -578,11 +578,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a0370aefed9df877f8cfb19281ed4b67f061d610"
+        "snapshotId": "e649b25e8077c25efc56cc0073c7ff5c9dfaaeb6"
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-live-endangered-nonendangered-animals",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/live-endangered-nonendangered-animals/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/live-endangered-nonendangered-animals/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -610,11 +610,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "09c8438c3adf0dd0e5d80baee3999272d82a3f89"
+        "snapshotId": "75391892ee704534ec799f20092323bcea78723e"
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-tobacco-related-products",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/tobacco-related-products/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/tobacco-related-products/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -642,11 +642,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "42d1c8fcc576029a801f5a526d5903bae06bd831"
+        "snapshotId": "ca5557e487e0efb8d63189db65e499188fed6d7d"
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-weapons-ammunitions-explosives",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/weapons-ammunitions-explosives/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/weapons-ammunitions-explosives/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -674,11 +674,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "352bd8a6fff573f161802c346951c7680f20785c"
+        "snapshotId": "1f49582caee01759b37e007a0d739b631c5c8d23"
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-drugs-pharmaceuticals",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/drugs-pharmaceuticals/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/drugs-pharmaceuticals/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -706,11 +706,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b6d32bf34c1d67c1243f3dfe70e84cf5c32e18ae"
+        "snapshotId": "13ff911083b533e7bf672d6063815ce5a6fb824b"
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-drug-alcohol-addiction-treatment",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/drug-alcohol-addiction-treatment/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/drug-alcohol-addiction-treatment/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -738,11 +738,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3b60939a27553677109b2ce2217258474d5cf869"
+        "snapshotId": "a10a9c345d7a9c756119581f75d354a89c9c4e0f"
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-financial-services",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/financial-services/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/financial-services/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -770,11 +770,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "525c268473f00ee5a61dbd3c78f7ccedd6ae5f8f"
+        "snapshotId": "90d388e17cbc0c867d454b8d9edd4d3a5f7f6718"
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-cryptocurrency-products-and-services",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/cryptocurrency-products-and-services/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/cryptocurrency-products-and-services/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -802,11 +802,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "19b86f1f5ffb36b0f64b6d7cc7a3ce2707c748db"
+        "snapshotId": "067b1a7e0ac9f27484270abfe9e30891806c7a14"
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-gambling-games",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/gambling-games/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/gambling-games/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -834,11 +834,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d60c3eca9221bb744ad410d7c1543c7313abf9f1"
+        "snapshotId": "502248e16ccbe34170d9a3c586faa8961b99dd09"
       },
       {
         "id": "policies-ad-standards-restricted-goods-services-prohibited-documents-and-financial-services",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/prohibited-documents-and-financial-services/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/prohibited-documents-and-financial-services/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -866,11 +866,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "fb9a3f5d96283026c672afd97887ae9b9e45e3b5"
+        "snapshotId": "9fe6b7bbf14baf3713f7a1c8a8f1e6633da6c659"
       },
       {
         "id": "policies-ad-standards-objectionable-content-adult-nudity-and-sexual-activity",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-nudity-and-sexual-activity/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-nudity-and-sexual-activity/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -898,11 +898,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "0b75083b853f51abe061f2e89383de6c6db9bde3"
+        "snapshotId": "8979ebdd7fc322f00fe6f15cc6a801a2d6f5eabc"
       },
       {
         "id": "policies-ad-standards-objectionable-content-adult-sexual-exploitation",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-sexual-exploitation/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-sexual-exploitation/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -930,11 +930,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "352372ef518a5af8526b51350ed1d419d562b264"
+        "snapshotId": "37c5d537300b8e138ce0ab7022f7af754c24799b"
       },
       {
         "id": "policies-ad-standards-objectionable-content-adult-sexual-solicitation-and-sexually-explicit-language",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-sexual-solicitation-and-sexually-explicit-language/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-sexual-solicitation-and-sexually-explicit-language/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -962,11 +962,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "458a53bd53ceddd37a810343a839adaaed5a38b3"
+        "snapshotId": "8d801a9dc7b233852ec06d6815fa18d7e07ffadd"
       },
       {
         "id": "policies-ad-standards-objectionable-content-bullying-harassment",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/bullying-harassment/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/bullying-harassment/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -994,11 +994,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c77b32a354d71b3bd6c2882fe07851a3af81ec0b"
+        "snapshotId": "34eef3a814a3da7d46c5f7bca025007c22f2185c"
       },
       {
         "id": "policies-ad-standards-objectionable-content-profanity",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/profanity/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/profanity/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1026,11 +1026,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e20c36b9a78beada232d171db98d738b305bda5a"
+        "snapshotId": "dce4a39b32283489bae422bdf25c52a30bb60c20"
       },
       {
         "id": "policies-ad-standards-objectionable-content-privacy-violations-personal-attributes",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1058,11 +1058,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "cc16ab84a6c1bf4edcbbe570eedefc4e4771ef71"
+        "snapshotId": "7a412df19b7db223086a86d4fceff9b4a54b5bed"
       },
       {
         "id": "policies-ad-standards-objectionable-content-violent-graphic-content",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/violent-graphic-content/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/violent-graphic-content/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1090,11 +1090,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e754444ffa94047c58fd2a7151f5d5bcf7a6c567"
+        "snapshotId": "027440bf6bd7d873f6b25f9185f3ed36b7d50ac4"
       },
       {
         "id": "policies-ad-standards-objectionable-content-suicide-selfinjury-eating-disorders",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/suicide-selfinjury-eating-disorders/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/suicide-selfinjury-eating-disorders/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1122,11 +1122,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "df288dc1e2533b24f48f795b7a87cdd69ce9149b"
+        "snapshotId": "ae003581f34b9f2df2478de6ff868c2fd80a32ce"
       },
       {
         "id": "policies-ad-standards-intellectual-property-infringement-third-party-infringement",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/intellectual-property-infringement/third-party-infringement/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/intellectual-property-infringement/third-party-infringement/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1154,11 +1154,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "0ccf76c3c786f410f9e1f23e89fc8eff5aa909c8"
+        "snapshotId": "f4b01edfa1010f010730e3f1ee0592494cea01ba"
       },
       {
         "id": "policies-ad-standards-intellectual-property-infringement-Using-Meta-Intellectual-Property-Licenses",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/intellectual-property-infringement/Using-Meta-Intellectual-Property-Licenses/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/intellectual-property-infringement/Using-Meta-Intellectual-Property-Licenses/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1186,11 +1186,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "341d177c3f81691386d55f727bed4db43d429f5d"
+        "snapshotId": "ac24be804cf71959462c3481b1f0c0b682a7a856"
       },
       {
         "id": "policies-ad-standards-SIEP-advertising-SIEP",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/SIEP-advertising/SIEP/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/SIEP-advertising/SIEP/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1218,11 +1218,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d9fbf3b616ef0c893e934cd2f1f895ed95cec343"
+        "snapshotId": "540900ad9ebd50726cbf223e97ec6bd3e4cb17c7"
       },
       {
         "id": "policies-ad-standards-business-assets-account-integrity",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/account-integrity/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/account-integrity/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1250,11 +1250,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "580b809e35413d9f55b71507353408ff84addaff"
+        "snapshotId": "e835a46c9a5b7240504e003ec5be847cb7620bb8"
       },
       {
         "id": "policies-ad-standards-business-assets-inauthentic-behavior",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/inauthentic-behavior/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/inauthentic-behavior/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1282,11 +1282,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "bc306ef8b7eb2d8ee28267a97b129ddaa2a42a0c"
+        "snapshotId": "49f8da16ffcd3d8abed867f3abff86211013830e"
       },
       {
         "id": "policies-ad-standards-business-assets-Cybersecurity",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/Cybersecurity/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/Cybersecurity/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1314,11 +1314,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "437869e683ebec3322f040d2584031117f654361"
+        "snapshotId": "589d8e55513adefef957b03729de87ff8128d061"
       },
       {
         "id": "policies-ad-standards-business-assets-spam",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/spam/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/spam/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1346,11 +1346,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "7be7e9744737f2c8e94104433e19999eefa8c419"
+        "snapshotId": "98ec2b066c5ba79ce5257939c5f788b1433abd9b"
       },
       {
         "id": "policies-ad-standards-business-assets-user-requests",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/user-requests/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/user-requests/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1378,11 +1378,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "93de355924c1c862a7345f02410698e2579864c3"
+        "snapshotId": "906767115a197c373e3c091fb2c8c1a0ad9eb36f"
       },
       {
         "id": "policies-ad-standards-community-standards",
-        "fetch": "https://transparency.meta.com/policies/ad-standards/community-standards/",
+        "fetch": "https://transparency.meta.com/policies/ad-standards/community-standards/?locale=en_GB",
         "select": [
           "main"
         ],
@@ -1410,11 +1410,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "466feb53347ee42d18300c2a33b39d7b5e1873f0"
+        "snapshotId": "1fed9cea96f6aa45d71186e1827ed24bb2d4482e"
       },
       {
         "id": "business-help-975570072950669",
-        "fetch": "https://www.facebook.com/business/help/975570072950669?id=434838534925385",
+        "fetch": "https://www.facebook.com/business/help/975570072950669?locale=en_GB",
         "select": [
           "#redesign-headers",
           "#faq-page"
@@ -1437,11 +1437,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "896d1482c4003574b79b558d08dcf9fc506635aa"
+        "snapshotId": "649453665b6eada3fa2470afad894ff1cecd84d1"
       },
       {
         "id": "business-help-399587795372584",
-        "fetch": "https://www.facebook.com/business/help/399587795372584",
+        "fetch": "https://www.facebook.com/business/help/399587795372584?locale=en_GB",
         "select": [
           "#redesign-headers",
           "#faq-page"
@@ -1464,7 +1464,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "0eb182c92f05cfbac6eb440f3b200a6cd9751632"
+        "snapshotId": "804f8eb79c7fef9e25413e0f30d9ba1539557826"
       }
     ]
   }
