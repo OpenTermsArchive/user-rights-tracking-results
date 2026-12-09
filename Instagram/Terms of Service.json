@@ -1,12 +1,12 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-09T00:47:52.308Z",
+    "date": "2026-12-09T12:48:17.705Z",
     "serviceName": "Instagram",
     "sourceDocuments": [
       {
         "id": "581066165581870",
-        "fetch": "https://help.instagram.com/581066165581870",
+        "fetch": "https://help.instagram.com/581066165581870?locale=en_GB",
         "select": [
           "[role=\"main\"]"
         ],
@@ -22,11 +22,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ef25c31b5bdcf17336907b3f2ee7ddbcef8f43f3"
+        "snapshotId": "2b91c815bee6c01e005c7729f95b96bf41b15350"
       },
       {
         "id": "legal-eu-ai-terms",
-        "fetch": "https://www.facebook.com/legal/eu-ai-terms",
+        "fetch": "https://www.facebook.com/legal/eu-ai-terms?locale=en_GB",
         "select": [
           {
             "startBefore": "[role=\"main\"]",
@@ -45,7 +45,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "042817b647053e081a1b595b1209f28c94c87281"
+        "snapshotId": "0fbea72a12c1c4d618d8ca71721d0fb0cc8e6604"
       }
     ]
   }
