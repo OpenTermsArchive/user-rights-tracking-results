@@ -1,12 +1,12 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-09T00:31:16.585Z",
+    "date": "2026-12-09T12:31:16.476Z",
     "serviceName": "Facebook",
     "sourceDocuments": [
       {
         "id": "privacy-policy-printable",
-        "fetch": "https://mbasic.facebook.com/privacy/policy/printable/",
+        "fetch": "https://mbasic.facebook.com/privacy/policy/printable/?locale=en_GB",
         "select": [
           "#root"
         ],
@@ -22,17 +22,18 @@
               "_nc_gid",
               "oh",
               "h",
-              "oe"
+              "oe",
+              "locale2"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "82e3d120d0e8b78e59a42645b897828f7ca38c77"
+        "snapshotId": "57ba2cfef698c3d1509d58e8932d174daa8a319e"
       },
       {
         "id": "privacy-genai",
-        "fetch": "https://mbasic.facebook.com/privacy/genai",
+        "fetch": "https://mbasic.facebook.com/privacy/genai?locale=en_GB",
         "select": [
           "[role=\"main\"]"
         ],
@@ -47,17 +48,18 @@
               "_nc_gid",
               "oh",
               "h",
-              "oe"
+              "oe",
+              "locale2"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "04b14f87cfc9d9ab533878c6980de3e53300dffe"
+        "snapshotId": "9310fe953dcc7a546848328fe4c0dcc7b5949083"
       },
       {
         "id": "policies-other-policies-meta-ai-verification-terms",
-        "fetch": "https://transparency.meta.com/policies/other-policies/meta-ai-verification-terms",
+        "fetch": "https://transparency.meta.com/policies/other-policies/meta-ai-verification-terms?locale=en_GB",
         "select": [
           "main"
         ],
@@ -85,11 +87,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b45edb3269d26d7ace02d18e034204f5c0bb598c"
+        "snapshotId": "8dbbcf7b8b0390b28c7bc3e416d6b23619ba65ff"
       },
       {
         "id": "legal-meta-AI-disclosures",
-        "fetch": "https://www.facebook.com/legal/meta-AI-disclosures",
+        "fetch": "https://www.facebook.com/legal/meta-AI-disclosures?locale=en_GB",
         "select": [
           {
             "startBefore": "[role=\"main\"]",
@@ -102,13 +104,14 @@
               "_nc_gid",
               "oh",
               "h",
-              "oe"
+              "oe",
+              "locale2"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "99b966d289d9ad6f4e61f87b89d936e45fe9c270"
+        "snapshotId": "609d1c381638ba4249cf99b2465bc37b7f1d2840"
       }
     ]
   }
