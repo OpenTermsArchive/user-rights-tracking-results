@@ -1,52 +1,30 @@
 {
-  "runId": "ota-run-46091aef-da6a-4854-aad0-de0c0287b69e",
+  "runId": "ota-run-3016b36a-0f1a-4924-a70c-b52d2c74d944",
   "collectionId": "user-rights",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-09T00:30:03.733Z",
-    "endDate": "2026-12-09T01:24:06.924Z",
+    "startDate": "2026-12-09T12:30:03.361Z",
+    "endDate": null,
     "engineVersion": "17.0.1",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
-    "commit": "059fa6fe49a4abd8656424e50a3ca959158ee8d9",
+    "commit": "29df9a5a31859c93831ee17eb72c7dbf75440feb",
     "services": 6,
     "terms": 36
   },
   "tracked": {
-    "ok": 35,
-    "failed": 1
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 36,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
     "newFailures": [],
-    "recoveries": [
-      {
-        "serviceId": "Facebook",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Facebook",
-        "termsType": "Community Guidelines"
-      },
-      {
-        "serviceId": "Facebook",
-        "termsType": "Advertising Content Policy"
-      },
-      {
-        "serviceId": "Instagram",
-        "termsType": "Community Guidelines"
-      }
-    ],
-    "reasonChanges": [
-      {
-        "serviceId": "Instagram",
-        "termsType": "Advertising Content Policy"
-      }
-    ]
+    "recoveries": [],
+    "reasonChanges": []
   },
   "transientErrors": 0
 }
