@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-09-29T23:11:18.325Z",
+    "date": "2026-12-13T01:28:39.980Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -18,8 +18,13 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "068e76ab2f797b29a79397433f994083b586bcd8"
+        "snapshotId": "c557b22dcd9510e7b78abec6a58183ecafbdfefb"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/safety/en/policies-and-engagement/upholding-human-rights'"
+      ]
+    }
   }
 }
