@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-13T01:28:27.595Z",
+    "date": "2026-12-13T12:50:35.968Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -184,15 +184,6 @@
         "mimeType": "text/html",
         "snapshotId": "39903a1fd8ed4a4fbf56cf296fc8ede5f9058de7"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines/en/sensitive-mature-themes/'",
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines/en/integrity-authenticity/'",
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines/en/regulated-commercial-activities/'",
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines/en/privacy-security/'",
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines/en/enforcement/'"
-      ]
-    }
+    ]
   }
 }
