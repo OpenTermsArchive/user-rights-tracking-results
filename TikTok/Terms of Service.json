@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-10-12T11:08:05.087Z",
+    "date": "2026-12-15T12:47:36.301Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -12,8 +12,11 @@
           ".lang-selection"
         ],
         "mimeType": "text/html",
-        "snapshotId": "b9146c01d1e4b73f055de3c94c9c099e80bd1f3d"
+        "snapshotId": "2d8006f1d0d2a6b44c6de8973b046fa7beacfe44"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"#policy-card\" has no match in the web page at 'https://www.tiktok.com/legal/page/eea/terms-of-service/en?region=IE'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
