@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-10-20T01:07:15.729Z",
+    "date": "2026-12-15T12:47:38.985Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -12,7 +12,7 @@
           ".lang-selection"
         ],
         "mimeType": "text/html",
-        "snapshotId": "f1ab51f3f88c12200fd137e530f04048bfa19e4f"
+        "snapshotId": "f32bd9912692215c2a22894d6c62e4fa4e184e86"
       },
       {
         "id": "legal-page-global-privacy-policy-for-younger-users-en",
@@ -22,7 +22,7 @@
           ".lang-selection"
         ],
         "mimeType": "text/html",
-        "snapshotId": "c82d0a93dff99bff9f589b52174dad86df20ffdb"
+        "snapshotId": "7c7befaa649429646b64ec4b1ddb499c1ab79ab2"
       },
       {
         "id": "legal-page-global-tiktok-ad-network-privacy-policy-en",
@@ -32,8 +32,11 @@
           ".lang-selection"
         ],
         "mimeType": "text/html",
-        "snapshotId": "436d9e490cba5c7f315c9ec5ce6988f487ad5146"
+        "snapshotId": "481ea1fa23827fce347ed5d85bcfbd4147572bcd"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"#policy-card\" has no match in the web page at 'https://www.tiktok.com/legal/page/eea/privacy-policy/en?region=IE'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
