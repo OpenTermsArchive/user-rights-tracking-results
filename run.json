@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-3fbb9937-08c2-44cb-8a6e-8fa7471fdbea",
+  "runId": "ota-run-a1bdfd15-1ff3-473d-9d96-8185567aa88f",
   "collectionId": "user-rights",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-15T12:30:03.530Z",
-    "endDate": "2026-12-15T13:05:50.604Z",
+    "startDate": "2026-12-16T00:30:03.048Z",
+    "endDate": null,
     "engineVersion": "17.0.1",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "29df9a5a31859c93831ee17eb72c7dbf75440feb",
@@ -14,30 +14,17 @@
     "terms": 36
   },
   "tracked": {
-    "ok": 28,
-    "failed": 8
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 36,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "TikTok",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "TikTok",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "TikTok",
-        "termsType": "Community Guidelines"
-      }
-    ],
+    "newFailures": [],
     "recoveries": [],
     "reasonChanges": []
   },
-  "transientErrors": 1
+  "transientErrors": 0
 }
