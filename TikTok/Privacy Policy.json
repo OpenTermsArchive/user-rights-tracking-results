@@ -1,18 +1,28 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-15T12:47:38.985Z",
+    "date": "2026-12-17T13:13:30.311Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
-        "id": "legal-page-eea-privacy-policy-en",
-        "fetch": "https://www.tiktok.com/legal/page/eea/privacy-policy/en?region=IE",
+        "id": "legal-page-global-privacy-policy-eea-archive-en",
+        "fetch": "https://www.tiktok.com/legal/page/global/privacy-policy-eea-archive/en?region=IE",
         "select": "#policy-card",
         "remove": [
           ".lang-selection"
         ],
         "mimeType": "text/html",
-        "snapshotId": "f32bd9912692215c2a22894d6c62e4fa4e184e86"
+        "snapshotId": "4783a63b8951804840b61e7724253ed80d3e2d25"
+      },
+      {
+        "id": "legal-page-row-privacy-policy-en",
+        "fetch": "https://www.tiktok.com/legal/page/row/privacy-policy/en?region=IE",
+        "select": "#policy-card",
+        "remove": [
+          ".lang-selection"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "a9e70efd4a4bedbe581d217ece30557515668c99"
       },
       {
         "id": "legal-page-global-privacy-policy-for-younger-users-en",
@@ -22,7 +32,7 @@
           ".lang-selection"
         ],
         "mimeType": "text/html",
-        "snapshotId": "7c7befaa649429646b64ec4b1ddb499c1ab79ab2"
+        "snapshotId": "090385eba1c66db8602117e52d5f9e72765d0421"
       },
       {
         "id": "legal-page-global-tiktok-ad-network-privacy-policy-en",
@@ -32,11 +42,8 @@
           ".lang-selection"
         ],
         "mimeType": "text/html",
-        "snapshotId": "481ea1fa23827fce347ed5d85bcfbd4147572bcd"
+        "snapshotId": "9ab657f06d796b079e7415ffe4d12e840f1043a3"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \"#policy-card\" has no match in the web page at 'https://www.tiktok.com/legal/page/eea/privacy-policy/en?region=IE'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
