@@ -1,40 +1,30 @@
 {
-  "runId": "ota-run-8e51cb1f-5af2-4b15-ac7c-78ffe885274d",
+  "runId": "ota-run-823eccf9-b00d-4113-9126-89ad983aa8c8",
   "collectionId": "user-rights",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-21T12:30:03.960Z",
-    "endDate": "2026-12-21T13:05:53.509Z",
-    "engineVersion": "17.0.1",
-    "status": "completed"
+    "startDate": "2026-12-22T00:30:04.146Z",
+    "endDate": null,
+    "engineVersion": "17.1.0",
+    "status": "in_progress"
   },
   "declarations": {
-    "commit": "750836786c3ea70f799d450da273ddf4fe5e3676",
+    "commit": "d30dd0f367e7ce90db5b1f0583ee3a6932a4fbf0",
     "services": 6,
     "terms": 36
   },
   "tracked": {
-    "ok": 33,
-    "failed": 3
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 36,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Facebook",
-        "termsType": "Advertising Content Policy"
-      }
-    ],
+    "newFailures": [],
     "recoveries": [],
-    "reasonChanges": [
-      {
-        "serviceId": "Instagram",
-        "termsType": "Community Guidelines"
-      }
-    ]
+    "reasonChanges": []
   },
   "transientErrors": 0
 }
