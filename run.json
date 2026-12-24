@@ -4,9 +4,9 @@
   "schedule": "30 */12 * * *",
   "lastRun": {
     "startDate": "2026-12-24T00:30:04.425Z",
-    "endDate": null,
+    "endDate": "2026-12-24T01:12:44.961Z",
     "engineVersion": "18.0.0",
-    "status": "in_progress"
+    "status": "completed"
   },
   "declarations": {
     "commit": "19de9b3c69cb96604703423d100aa48af33cdcf8",
@@ -14,16 +14,25 @@
     "terms": 36
   },
   "tracked": {
-    "ok": 0,
-    "failed": 0
+    "ok": 34,
+    "failed": 2
   },
   "coverage": {
-    "processed": 0,
+    "processed": 36,
     "skipped": []
   },
   "transitions": {
     "newFailures": [],
-    "recoveries": [],
+    "recoveries": [
+      {
+        "serviceId": "Facebook",
+        "termsType": "Community Guidelines"
+      },
+      {
+        "serviceId": "Facebook",
+        "termsType": "Advertising Content Policy"
+      }
+    ],
     "reasonChanges": []
   },
   "transientErrors": 0
