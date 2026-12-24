@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-fbff1370-14af-406f-89c6-20769c09821d",
+  "runId": "ota-run-3e83897e-b631-4d1f-b635-7e6f9474e60d",
   "collectionId": "user-rights",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-23T12:30:04.231Z",
-    "endDate": "2026-12-23T13:00:40.192Z",
+    "startDate": "2026-12-24T00:30:04.425Z",
+    "endDate": null,
     "engineVersion": "18.0.0",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "19de9b3c69cb96604703423d100aa48af33cdcf8",
@@ -14,27 +14,17 @@
     "terms": 36
   },
   "tracked": {
-    "ok": 32,
-    "failed": 4
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 36,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
     "newFailures": [],
-    "recoveries": [
-      {
-        "serviceId": "Facebook",
-        "termsType": "Privacy Policy"
-      }
-    ],
-    "reasonChanges": [
-      {
-        "serviceId": "Facebook",
-        "termsType": "Community Guidelines"
-      }
-    ]
+    "recoveries": [],
+    "reasonChanges": []
   },
   "transientErrors": 0
 }
