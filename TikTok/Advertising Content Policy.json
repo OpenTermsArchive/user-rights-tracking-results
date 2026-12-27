@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-26T13:31:34.271Z",
+    "date": "2026-12-27T01:25:30.646Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -20,7 +20,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c0ca5de8696afc85175d80351f7aa1966da953a1"
+        "snapshotId": "c3af7f0269e45e8ee971149da83fe46f87cee9b6"
       },
       {
         "id": "help-article-tiktok-ads-policy-ad-format-and-functionality",
@@ -38,7 +38,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "630aef6fca06d9c19138bb0241fa0789e33d6cf4"
+        "snapshotId": "77f92bbb3742bd8f9f225837e955692cd779e369"
       },
       {
         "id": "help-article-tiktok-ads-policy-adult-content",
@@ -56,7 +56,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "434de19fed68988c7524132ef673f90c0c7ac3d6"
+        "snapshotId": "33b28c27ad37dee47f00ab80ca474d4acccd5618"
       },
       {
         "id": "help-article-tiktok-ads-policy-alcohol",
@@ -74,7 +74,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "98d95caf6ec30909517a55507e146a07ced5e9ae"
+        "snapshotId": "2b75b4aa892aaa8d9575e847fb271d510654b5c7"
       },
       {
         "id": "help-article-tiktok-ads-policy-animals-and-environment",
@@ -92,7 +92,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9dcd470b5fba1f12d9a06633880d050f58b313af"
+        "snapshotId": "d26a0f8df9b9db3958c43700a26197bf9b029e90"
       },
       {
         "id": "help-article-tiktok-ads-policy-dangerous-products-or-services",
@@ -110,7 +110,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "fe6572c5c8fa27b929767fc78adc8bd8709fabfd"
+        "snapshotId": "e94dc202bdc2d143a0032b17b7687b67ad4a9177"
       },
       {
         "id": "help-article-tiktok-ads-policy-deceptive-practices",
@@ -128,7 +128,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "2665b0c20035a5acac91d9644a1da5365ef7bb1a"
+        "snapshotId": "3880b94f6404f223864f46d1c3cbe6c6de729e5a"
       },
       {
         "id": "help-article-discrimination-harassment-bullying",
@@ -146,7 +146,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a48ec1da3d2fb12c6681655904db1e1228d756f0"
+        "snapshotId": "1ef7c6bf977b22c21a1c63b2a6bcd60788c8b02b"
       },
       {
         "id": "help-article-tiktok-ads-policy-financial-services",
@@ -163,8 +163,8 @@
           "normalizeLastUpdatedMonth"
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "22939540cb8930b5f674a833c447de82365fc96c"
       },
       {
         "id": "help-article-tiktok-ads-policy-gambling-and-games",
@@ -182,7 +182,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "5c9547a5243a5baa070cf223a92034e749b09e61"
+        "snapshotId": "91e249b00c04dfdbcac4b5ce5d0e749078567bf9"
       },
       {
         "id": "help-article-tiktok-ads-policy-healthcare-pharmaceuticals",
@@ -199,8 +199,8 @@
           "normalizeLastUpdatedMonth"
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "f2c00b66f8efb66510ce290457984a7e41196866"
       },
       {
         "id": "help-article-tiktok-ads-policy-intellectual-property-infringement",
@@ -218,7 +218,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "abde245efaf68f875f3345348ecfad1148910a38"
+        "snapshotId": "a1d3cac392df453f2e43deb9976bc76f6e5903de"
       },
       {
         "id": "help-article-tiktok-ads-policy-misinformation",
@@ -236,7 +236,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "7515d32918a7c0dcccde89f575eee10786f1033a"
+        "snapshotId": "db438ca3bdd535cc7f73753471e03cc3857b4ce6"
       },
       {
         "id": "help-article-tiktok-ads-policy-misleading-and-false-content",
@@ -254,7 +254,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "1c45e12c30d2639ea5d9ddf5014cd029e25a42aa"
+        "snapshotId": "1306f573e40d6407fa083d2b3a3b9404abb95f5f"
       },
       {
         "id": "help-article-tiktok-ads-policy-other-products-and-services",
@@ -272,7 +272,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "014ebe31a22a8966b6664922e4cc4c4e940c5a22"
+        "snapshotId": "afde4030587f939a3623fffd1990733942736df9"
       },
       {
         "id": "help-article-tiktok-ads-policy-politics-government-and-elections",
@@ -290,7 +290,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "da10b6b90114ca4c82b25ff30e9feb6740f9e179"
+        "snapshotId": "37fa624341c32f3920dd945ad408853da5a2518e"
       },
       {
         "id": "help-article-tiktok-ads-policy-suicide-and-self-harm",
@@ -308,7 +308,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ee41442ae7529ab5197a62129dd51bfbf3595a38"
+        "snapshotId": "65ba2517c7cc65892085fb14cd39b32c65e80684"
       },
       {
         "id": "help-article-tiktok-after-conversion-experience-policy",
@@ -326,7 +326,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8a553357595cdf7081ce3e9b5a6c383b087822a2"
+        "snapshotId": "0fb59a2faf4d26a4b95318411cc772bf2c6afe59"
       },
       {
         "id": "help-article-tiktok-ads-policy-violence-and-dangerous-activities",
@@ -344,7 +344,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "cabb74a3d03275c4e6d83d8635ad765e6f5af4b3"
+        "snapshotId": "c1a817058ae8c24e17d10765ca2b4703bade54d0"
       },
       {
         "id": "help-article-tiktok-ads-policy-weight-management",
@@ -362,12 +362,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c9f61087d0433c3f20468b775f0e346e6f85d055"
+        "snapshotId": "5aef79131c6e6c91cdf212ab071101e09130be84"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://ads.tiktok.com/help/article/tiktok-ads-policy-financial-services'",
-      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://ads.tiktok.com/help/article/tiktok-ads-policy-healthcare-pharmaceuticals'"
     ]
   }
 }
