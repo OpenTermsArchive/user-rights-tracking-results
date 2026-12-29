@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-11-05T13:17:27.755Z",
+    "date": "2026-12-29T13:28:00.329Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -13,7 +13,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "50748e45db54fa3f998ac79e12085a03fb41c6f4"
+        "snapshotId": "8b00dd2245f5101fe16ad9b2d98643f478b22d81"
       },
       {
         "id": "legal-page-eea-virtual-items-en",
@@ -24,7 +24,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d825ca0a046979253de4d9ef6a84d9a6de6c88fb"
+        "snapshotId": "5cd07b48c294da58b6ccd4bf674ac3f06ce657c6"
       },
       {
         "id": "legal-page-global-tiktok-creator-rewards-program-eea-en",
@@ -35,7 +35,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6802665c59c5a5cbb359752e32ed2d777e2f2f25"
+        "snapshotId": "60fbc5a7f294e19ae1ce1577a3dbc0b46c14ea13"
       },
       {
         "id": "legal-page-global-tiktok-creativity-program-beta-terms-eea-en",
@@ -46,7 +46,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a1856e2f7135e16972746c5278023f80704d60ff"
+        "snapshotId": "bff5608ac4de1dd9417258fcfa344d4ea0b4f5f8"
       },
       {
         "id": "legal-page-global-bc-policy-en",
@@ -57,7 +57,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "27b0ddc1aa1321b52f8263f07270c28c564d2174"
+        "snapshotId": "853f1a4b30ac2ba306cc1c7b7b0915ba0bbc8850"
       },
       {
         "id": "legal-page-global-tiktok-creator-fund-terms-eu-en",
@@ -68,7 +68,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d590e828b3fba7672b5deaeba421bbfecbf3a4bf"
+        "snapshotId": "dcbc4516aea94676702a1962420ec9538ec73244"
       },
       {
         "id": "live-creators-en-US-rules_and_guidance-live_monetization_guidelines",
@@ -79,7 +79,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8011087a5c21241c27b20460df40dc3505a60605"
+        "snapshotId": "e703f20fe633aebd898a6c9c5b63452696800540"
       },
       {
         "id": "creator-academy-en-article-creator-code-of-conduct",
@@ -90,7 +90,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ac3570f7256422d22c6c3f447cb537a43823ddf4"
+        "snapshotId": "69d28233dc311e55ad0266f3ef40411990b5d400"
       },
       {
         "id": "en-business-and-creator-creator-and-business-accounts-promoting-a-brand-product-or-service",
@@ -104,7 +104,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c215ba104c3aa0cd5a3bb426c29ee8b2761b1808"
+        "snapshotId": "362ed202fefdae4fdfac745fea130a02286c1594"
       },
       {
         "id": "en-business-and-creator-creator-and-business-accounts-commercial-use-of-music-on-tiktok",
@@ -118,8 +118,13 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3ca4bc6a33cfccac1b6e1bcb1e3f0315e30b870c"
+        "snapshotId": "e41e8e3e62c5cddca47c6e4b74ae66acde3a33af"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/legal/page/global/tiktok-creator-fund-terms-eu/en?region=IE'"
+      ]
+    }
   }
 }
