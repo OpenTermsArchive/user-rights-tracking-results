@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-29T13:28:00.329Z",
+    "date": "2026-12-30T01:20:16.246Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -24,7 +24,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "5cd07b48c294da58b6ccd4bf674ac3f06ce657c6"
+        "snapshotId": "902a6717ff3a2b9b2c6e949011deed69f4e5c2ab"
       },
       {
         "id": "legal-page-global-tiktok-creator-rewards-program-eea-en",
@@ -79,7 +79,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e703f20fe633aebd898a6c9c5b63452696800540"
+        "snapshotId": "575cb19c71ccf0906e8efc6229989026b360b70a"
       },
       {
         "id": "creator-academy-en-article-creator-code-of-conduct",
@@ -90,7 +90,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "69d28233dc311e55ad0266f3ef40411990b5d400"
+        "snapshotId": "3baac9622c2b0ad51669a6681d0d84a5e14b1e09"
       },
       {
         "id": "en-business-and-creator-creator-and-business-accounts-promoting-a-brand-product-or-service",
@@ -104,7 +104,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "362ed202fefdae4fdfac745fea130a02286c1594"
+        "snapshotId": "18a8341b3d482e69012dc4b5ce9656478c021fa5"
       },
       {
         "id": "en-business-and-creator-creator-and-business-accounts-commercial-use-of-music-on-tiktok",
@@ -118,13 +118,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e41e8e3e62c5cddca47c6e4b74ae66acde3a33af"
+        "snapshotId": "1ee54589631b8ef8616c1d2ee4e72eda3712bf6f"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/legal/page/global/tiktok-creator-fund-terms-eu/en?region=IE'"
-      ]
-    }
+    ]
   }
 }
