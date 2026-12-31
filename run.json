@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-b7a88775-361f-4123-beef-bd94f36f3dce",
+  "runId": "ota-run-e1b99380-55f7-4909-b6d7-03cc8ddbd503",
   "collectionId": "user-rights",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-30T12:30:03.691Z",
-    "endDate": "2026-12-30T13:19:13.655Z",
+    "startDate": "2026-12-31T00:30:04.158Z",
+    "endDate": null,
     "engineVersion": "18.0.0",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "19de9b3c69cb96604703423d100aa48af33cdcf8",
@@ -14,28 +14,15 @@
     "terms": 36
   },
   "tracked": {
-    "ok": 33,
-    "failed": 3
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 36,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Instagram",
-        "termsType": "Community Guidelines"
-      },
-      {
-        "serviceId": "Instagram",
-        "termsType": "Advertising Content Policy"
-      },
-      {
-        "serviceId": "TikTok",
-        "termsType": "Community Guidelines"
-      }
-    ],
+    "newFailures": [],
     "recoveries": [],
     "reasonChanges": []
   },
