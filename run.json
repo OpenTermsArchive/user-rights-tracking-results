@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-2ac11940-f3c2-460f-954a-180b36c7391c",
+  "runId": "ota-run-1d9ddae1-765f-4029-bf24-9da47fdd9aa2",
   "collectionId": "user-rights",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2027-01-01T00:30:04.753Z",
-    "endDate": "2027-01-01T01:09:10.523Z",
+    "startDate": "2027-01-01T12:30:04.239Z",
+    "endDate": null,
     "engineVersion": "18.0.0",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "19de9b3c69cb96604703423d100aa48af33cdcf8",
@@ -14,42 +14,17 @@
     "terms": 36
   },
   "tracked": {
-    "ok": 30,
-    "failed": 6
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 36,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Facebook",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Facebook",
-        "termsType": "Community Guidelines"
-      },
-      {
-        "serviceId": "Facebook",
-        "termsType": "Advertising Content Policy"
-      },
-      {
-        "serviceId": "Instagram",
-        "termsType": "Community Guidelines"
-      },
-      {
-        "serviceId": "Instagram",
-        "termsType": "Advertising Content Policy"
-      },
-      {
-        "serviceId": "TikTok",
-        "termsType": "Advertising Content Policy"
-      }
-    ],
+    "newFailures": [],
     "recoveries": [],
     "reasonChanges": []
   },
-  "transientErrors": 1
+  "transientErrors": 0
 }
