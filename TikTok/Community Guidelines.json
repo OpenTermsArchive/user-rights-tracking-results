@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-31T01:16:06.049Z",
+    "date": "2027-01-01T01:02:20.351Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -184,6 +184,11 @@
         "mimeType": "text/html",
         "snapshotId": "f54be78382a22d6bbb7cbbbab1bc7c79f4185150"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.tiktok.com/safety/en/policies-and-engagement/youth-safety'"
+      ]
+    }
   }
 }
